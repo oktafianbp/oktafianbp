@@ -4,7 +4,7 @@
 
 **[Live Interactive Portfolio & 5 Engineering Labs (oktafianbp.github.io)](https://oktafianbp.github.io/)** · **[LinkedIn](https://linkedin.com/in/oktafianbp)** · **[ETS TOEFL ITP 590 Silver Cert.](https://oktafianbp.github.io/assets/docs/TOEFL_ITP_590_Silver_Certificate_Public.pdf)** · **[ooktafian77@gmail.com](mailto:ooktafian77@gmail.com)**
 
-B.Eng. in Electrical Engineering graduate from Universitas Islam Indonesia (**Accredited Unggul BAN-PT & International IABEE**, **GPA 3.20/4.00**, **Official ETS TOEFL ITP 590 CEFR B2 Silver with Listening 63 [C1]**). My work connects shop-floor power, protection, and automation engineering (3-phase motor protection, 20 kV utility distribution, Siemens S7-1200 & Beckhoff TwinCAT 3 PLC/SCADA, off-grid solar PV) with CI-verified industrial software and IIoT telemetry.
+B.Eng. in Electrical Engineering graduate from Universitas Islam Indonesia (**Accredited Unggul BAN-PT & International IABEE**, **GPA 3.20/4.00**, **Official ETS TOEFL ITP 590 CEFR B2 Silver [Cert. No. 1507638, Listening 63 C1]**). My work connects shop-floor power, protection, and automation engineering (3-phase motor protection, 20 kV utility distribution, Siemens S7-1200 & Beckhoff TwinCAT 3 PLC/SCADA, off-grid solar PV) with CI-verified industrial software and IIoT telemetry.
 
 ---
 
