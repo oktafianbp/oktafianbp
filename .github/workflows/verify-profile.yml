@@ -3,7 +3,7 @@ name: Profile Integrity & Hygiene CI
 on:
   push:
     branches: [main]
-  # Weekly sanity check verifying SVG headers and README hygiene.
+  # Weekly sanity check verifying SVG headers, telemetry cards, and README hygiene.
   schedule:
     - cron: "30 1 * * 1"
   workflow_dispatch:
@@ -23,19 +23,25 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Verify dual-theme SVGs, links, and privacy rules
+      - name: Regenerate & verify dual-theme SVGs, links, and privacy rules
         run: |
+          python scripts/refresh_telemetry_svg.py
           python - <<'PY'
           import pathlib, xml.etree.ElementTree as ET
           readme = pathlib.Path("README.md").read_text(encoding="utf-8")
-          for asset in ("assets/profile_header_light.svg", "assets/profile_header_dark.svg"):
+          for asset in (
+              "assets/profile_header_light.svg",
+              "assets/profile_header_dark.svg",
+              "assets/telemetry_card_light.svg",
+              "assets/telemetry_card_dark.svg",
+          ):
               p = pathlib.Path(asset)
               assert p.exists(), f"Missing {asset}"
               ET.fromstring(p.read_text(encoding="utf-8"))
               assert asset in readme, f"Unreferenced {asset}"
           for banned in ("\u2014", "\u2013", "\u2192", "3524221410020003", "15076386", "0813", "glints", "2027"):
               assert banned.lower() not in readme.lower(), f"Forbidden token: {banned!r}"
-          for req in ("oktafianbp.github.io", "bit.ly/oktafianbp-portfolio", "1507638", "prefers-color-scheme: dark"):
+          for req in ("oktafianbp.github.io", "cover-letter-studio", "bit.ly/oktafianbp-portfolio", "1507638", "prefers-color-scheme: dark"):
               assert req in readme, f"Missing required reference: {req}"
-          print("PROFILE CI PASS: dual-theme SVGs valid XML, README privacy & links clean.")
+          print("PROFILE CI PASS: dual-theme SVGs & telemetry cards valid XML, README privacy & links clean.")
           PY

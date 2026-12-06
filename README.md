@@ -6,9 +6,9 @@
 
 # Oktafian Bayu Prakosa, S.T.
 
-**[Live Interactive Workspace v4 & 5 SCADA Labs (oktafianbp.github.io)](https://oktafianbp.github.io/)** · **[Track A: Power & PLC](https://oktafianbp.github.io/?track=power)** · **[Track B: IIoT & Fullstack](https://oktafianbp.github.io/?track=systems)** · **[Notion Portfolio (bit.ly/oktafianbp-portfolio)](https://bit.ly/oktafianbp-portfolio)** · **[LinkedIn](https://linkedin.com/in/oktafianbp)** · **[GitLab](https://gitlab.com/oktafianbp)** · **[ETS TOEFL 590 PDF](https://oktafianbp.github.io/assets/docs/TOEFL_ITP_590_Silver_Certificate_Public.pdf)** · **[ooktafian77@gmail.com](mailto:ooktafian77@gmail.com)**
+**[Live Interactive Workspace v5.1 & 9 Engineering Modules (oktafianbp.github.io)](https://oktafianbp.github.io/)** · **[Track A: Power & PLC](https://oktafianbp.github.io/?track=power)** · **[Track B: IIoT & Fullstack](https://oktafianbp.github.io/?track=systems)** · **[Apply Studio v5.1 PWA](https://oktafianbp.github.io/cover-letter-studio/)** · **[Notion Portfolio (bit.ly/oktafianbp-portfolio)](https://bit.ly/oktafianbp-portfolio)** · **[LinkedIn](https://linkedin.com/in/oktafianbp)** · **[GitLab](https://gitlab.com/oktafianbp)** · **[ETS TOEFL 590 PDF](https://oktafianbp.github.io/assets/docs/TOEFL_ITP_590_Silver_Certificate_Public.pdf)** · **[ooktafian77@gmail.com](mailto:ooktafian77@gmail.com)**
 
-[![Profile CI](https://github.com/oktafianbp/oktafianbp/actions/workflows/verify-profile.yml/badge.svg)](https://github.com/oktafianbp/oktafianbp/actions/workflows/verify-profile.yml) [![Portfolio CI](https://github.com/oktafianbp/oktafianbp.github.io/actions/workflows/ci-verify.yml/badge.svg)](https://github.com/oktafianbp/oktafianbp.github.io/actions/workflows/ci-verify.yml)
+[![Profile CI](https://github.com/oktafianbp/oktafianbp/actions/workflows/verify-profile.yml/badge.svg)](https://github.com/oktafianbp/oktafianbp/actions/workflows/verify-profile.yml) [![Portfolio CI](https://github.com/oktafianbp/oktafianbp.github.io/actions/workflows/ci-verify.yml/badge.svg)](https://github.com/oktafianbp/oktafianbp.github.io/actions/workflows/ci-verify.yml) [![Apply Studio CI](https://github.com/oktafianbp/cover-letter-studio/actions/workflows/ci-verify.yml/badge.svg)](https://github.com/oktafianbp/cover-letter-studio/actions/workflows/ci-verify.yml)
 
 B.Eng. in Electrical Engineering graduate from Universitas Islam Indonesia (**BAN-PT Unggul & IABEE Accredited, Full Signatory of the Washington Accord**, **GPA 3.20/4.00**, **Official ETS TOEFL ITP 590 Silver, overall CEFR B2 [Cert. No. 1507638; Listening 63/68 C1]**). Builds live industrial power, protection, and automation systems (15 kW 3-phase motor protection, 20 kV utility distribution, Siemens S7-1200 & Beckhoff TwinCAT 3 PLC/SCADA, off-grid solar PV) alongside CI-verified enterprise software and IIoT telemetry. *(Canonical code host: GitHub · Mirror/DevSecOps profile: [gitlab.com/oktafianbp](https://gitlab.com/oktafianbp)).*
 
@@ -35,3 +35,13 @@ Additional documented builds: [`esp32-hydroponic-reservoir-telemetry`](https://g
 * **PT PLN (Persero) UP3 Surakarta, ULP Kartasura (`Oct 2024 - Nov 2024`):** Assisted live 20 kV distribution inspections (transformers, MV cables, PMT breakers, LBS/DS switches, protection relays) with zero K3 incidents and zero outages during PEPARNAS standby; evaluated **347 live-line (PDKB) maintenance jobs** across **908,834 customers** preserving **18,143.197 kWh** (`Rp 20,566,420.53`).
 * **Peer-Reviewed Publication (`JUPAMU Vol. 1 No. 3, May 2026`):** Led a 5-member team deploying six 100 Wp (600 W total) off-grid LiFePO4 solar street lights (**87.6% capital cost savings**). DOI: [`10.66031/jupamu.v1i3.297`](https://doi.org/10.66031/jupamu.v1i3.297).
 * **Core Competencies:** `IEC 60947`, `20 kV Distribution & PDKB`, `IEEE 1366`, `Siemens S7-1200 (TIA Portal LAD/FBD/SCL)`, `Beckhoff TwinCAT 3`, `Modbus RTU (RS485)`, `AutoCAD Electrical`, `ETAP`, `MATLAB/Simulink`, `LTspice`, `ESP32 Dual-Core FreeRTOS`, `Laravel 11 (PHP 8.3)`, `Python`, `Docker`, `GitLab CI/CD`, `MikroTik VLAN/Routing (UKK Certified)`.
+
+---
+
+## Self-Hosted Telemetry Snapshot (Weekly CI Verified)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry_card_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/telemetry_card_light.svg">
+  <img alt="Oktafian Engineering Telemetry Snapshot" src="assets/telemetry_card_light.svg" width="880">
+</picture>
