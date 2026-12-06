@@ -1,0 +1,59 @@
+name: Profile Integrity & Hygiene CI
+
+on:
+  push:
+    branches: [main]
+  # Weekly sanity check verifying SVG headers, telemetry cards, and README hygiene.
+  schedule:
+    - cron: "30 1 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Setup Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate & verify dual-theme SVGs, links, and privacy rules
+        run: |
+          python scripts/refresh_telemetry_svg.py
+          python - <<'PY'
+          import hashlib, pathlib, re, xml.etree.ElementTree as ET
+          readme = pathlib.Path("README.md").read_text(encoding="utf-8")
+          for asset in (
+              "assets/profile_header_light.svg",
+              "assets/profile_header_dark.svg",
+              "assets/telemetry_card_light.svg",
+              "assets/telemetry_card_dark.svg",
+          ):
+              p = pathlib.Path(asset)
+              assert p.exists(), f"Missing {asset}"
+              ET.fromstring(p.read_text(encoding="utf-8"))
+              assert asset in readme, f"Unreferenced {asset}"
+          assert not list(pathlib.Path(".github").glob("*bot*.yml")), "Forbidden bot config"
+          for banned in ("\u2014", "\u2013", "\u2192", "glints", "2027"):
+              assert banned.lower() not in readme.lower(), f"Forbidden token: {banned!r}"
+          banned_hashes = {
+              "b940b1a390ea89df44247f706a3447be803218e791a698baa63e2d0be0c4d189",
+              "0de9f13f6c1273b2e779d81e434ee5868e658c7529b9e0d2b267af7fa2b9c073",
+              "cfdeef7d67804ae9fd85d18c2c58c23cec00b094d9dd929f5bb6308b57537fbf",
+              "5b70ccdcefc59ae04e93f09d3515dfbe9a4ac5bde6b5ff398982fc00deccf364",
+              "ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32",
+          }
+          for tok in re.findall(r"[a-z0-9./_-]{4,}", readme.lower()):
+              assert hashlib.sha256(tok.encode()).hexdigest() not in banned_hashes, "Forbidden attribution token"
+          assert not re.search(r"\b\d{16}\b", readme), "Forbidden 16-digit ID pattern in README"
+          assert not re.search(r"(?:\+62\s?|0)8(?:13|22)\d{2,}", readme), "Forbidden phone pattern in README"
+          for req in ("oktafianbp.github.io", "cover-letter-studio", "bit.ly/oktafianbp-portfolio", "1507638", "prefers-color-scheme: dark"):
+              assert req in readme, f"Missing required reference: {req}"
+          print("PROFILE CI PASS: dual-theme SVGs & telemetry cards valid XML, README privacy & links clean.")
+          PY

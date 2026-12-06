@@ -1,0 +1,47 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile_header_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile_header_light.svg">
+  <img alt="Oktafian Bayu Prakosa Engineering Workspace Header" src="assets/profile_header_light.svg" width="880">
+</picture>
+
+# Oktafian Bayu Prakosa, S.T.
+
+**[Live Interactive Workspace & 9 Engineering Modules (oktafianbp.github.io)](https://oktafianbp.github.io/)** · **[Track A: Power & PLC](https://oktafianbp.github.io/?track=power)** · **[Track B: IIoT & Fullstack](https://oktafianbp.github.io/?track=systems)** · **[Apply Studio PWA](https://oktafianbp.github.io/cover-letter-studio/)** · **[Notion Portfolio (bit.ly/oktafianbp-portfolio)](https://bit.ly/oktafianbp-portfolio)** · **[LinkedIn](https://linkedin.com/in/oktafianbp)** · **[GitLab](https://gitlab.com/oktafianbp)** · **[ETS TOEFL 590 PDF](https://oktafianbp.github.io/assets/docs/TOEFL_ITP_590_Silver_Certificate_Public.pdf)** · **[ooktafian77@gmail.com](mailto:ooktafian77@gmail.com)**
+
+[![Profile CI](https://github.com/oktafianbp/oktafianbp/actions/workflows/verify-profile.yml/badge.svg)](https://github.com/oktafianbp/oktafianbp/actions/workflows/verify-profile.yml) [![Portfolio CI](https://github.com/oktafianbp/oktafianbp.github.io/actions/workflows/ci-verify.yml/badge.svg)](https://github.com/oktafianbp/oktafianbp.github.io/actions/workflows/ci-verify.yml) [![Apply Studio CI](https://github.com/oktafianbp/cover-letter-studio/actions/workflows/ci-verify.yml/badge.svg)](https://github.com/oktafianbp/cover-letter-studio/actions/workflows/ci-verify.yml)
+
+B.Eng. in Electrical Engineering graduate from Universitas Islam Indonesia (**BAN-PT Unggul & IABEE Accredited, Full Signatory of the Washington Accord**, **GPA 3.20/4.00**, **Official ETS TOEFL ITP 590 Silver, overall CEFR B2 [Cert. No. 1507638; Listening 63/68 C1]**). Builds live industrial power, protection, and automation systems (15 kW 3-phase motor protection, 20 kV utility distribution, Siemens S7-1200 & Beckhoff TwinCAT 3 PLC/SCADA, off-grid solar PV) alongside CI-verified enterprise software and IIoT telemetry. *(Canonical code host: GitHub · Mirror/DevSecOps profile: [gitlab.com/oktafianbp](https://gitlab.com/oktafianbp)).*
+
+---
+
+## Featured Engineering Repositories (Live Demos + Automated CI)
+
+| # | Repository & Live Lab | Engineering Domain & Stack | Verified Technical Outcome | CI Status |
+| :-: | :--- | :--- | :--- | :---: |
+| 01 | [`industrial-3phase-motor-protection-scada`](https://github.com/oktafianbp/industrial-3phase-motor-protection-scada) · [SCADA Twin](https://oktafianbp.github.io/#sim-motor-scada) | 15 kW 380 VAC Motor Protection, Schneider PM2230 (Modbus RS485), 3-Wire PT100, ESP32 Dual-Core FreeRTOS | Sub-10 ms Web SCADA HMI, 5-parameter auto-trip (`>= 29.49 A`, `7.0 s` DOL debounce), NVS fault latch | [![CI](https://github.com/oktafianbp/industrial-3phase-motor-protection-scada/actions/workflows/ci.yml/badge.svg)](https://github.com/oktafianbp/industrial-3phase-motor-protection-scada/actions/workflows/ci.yml) |
+| 02 | [`power-grid-pdkb-and-solar-pv-engineering`](https://github.com/oktafianbp/power-grid-pdkb-and-solar-pv-engineering) · [Grid & Solar Lab](https://oktafianbp.github.io/#sim-power-pdkb) | PT PLN 20 kV PDKB Reliability (`IEEE 1366`) & 600W Off-Grid LiFePO4 Solar PV Street Lighting | **347 PDKB jobs**, **18,143.197 kWh** (`Rp 20.57M`) preserved, **87.6% Solar CAPEX cut** ([JUPAMU DOI](https://doi.org/10.66031/jupamu.v1i3.297)) | [![CI](https://github.com/oktafianbp/power-grid-pdkb-and-solar-pv-engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/oktafianbp/power-grid-pdkb-and-solar-pv-engineering/actions/workflows/ci.yml) |
+| 03 | [`siemens-s7-1200-plc-automation-suite`](https://github.com/oktafianbp/siemens-s7-1200-plc-automation-suite) · [PLC Stepper](https://oktafianbp.github.io/#sim-plc-s7) | Siemens SIMATIC S7-1200 (`CPU 1214`), TIA Portal (LAD/FBD/SCL) & Beckhoff TwinCAT 3 | Automated bottle-filling line (`5 s` dwell, `< 63 C` heater, E-Stop drop) & 10 control modules ([Video](https://youtu.be/XCzKxR5flfQ)) | [![CI](https://github.com/oktafianbp/siemens-s7-1200-plc-automation-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/oktafianbp/siemens-s7-1200-plc-automation-suite/actions/workflows/ci.yml) |
+| 04 | [`enterprise-manufacturing-cost-governance`](https://github.com/oktafianbp/enterprise-manufacturing-cost-governance) · [Dummy Demo](https://oktafianbp.github.io/#sim-cost-governance) | Clean-room reference architecture for 6-division bid estimation & approval governance (PHP 8.3 / Laravel 11) | **394 production tests (>6,255 assertions, 100% pass)**, 85% ETag payload cut, Zero-Trust IAM & SHA-256 audit chain | [![CI](https://github.com/oktafianbp/enterprise-manufacturing-cost-governance/actions/workflows/ci.yml/badge.svg)](https://github.com/oktafianbp/enterprise-manufacturing-cost-governance/actions/workflows/ci.yml) |
+| 05 | [`solar-iot-paddy-field-telemetry`](https://github.com/oktafianbp/solar-iot-paddy-field-telemetry) · [Bayes Lab](https://oktafianbp.github.io/#sim-naive-bayes) | Off-grid Solar PV + SIM7000E 4G LTE/NB-IoT + TCS3200/FC-28 + On-Device Gaussian Naive Bayes (Thesis, Grade A) | **93.34% field moisture accuracy** (`n = 50`), `21.41 V` solar peak, `~2.8-day` autonomy ([UII DSpace](https://dspace.uii.ac.id/handle/123456789/58423)) | [![CI](https://github.com/oktafianbp/solar-iot-paddy-field-telemetry/actions/workflows/ci.yml/badge.svg)](https://github.com/oktafianbp/solar-iot-paddy-field-telemetry/actions/workflows/ci.yml) |
+| 06 | [`esp32-forest-fire-early-warning`](https://github.com/oktafianbp/esp32-forest-fire-early-warning) · [Case Study](https://oktafianbp.github.io/#work-forest-fire) | Standalone ESP32 hardware fusing IR Flame (`< 2000`), DHT11 (`>= 30.0 C`), and MQ-135 (`> 1800`) | 3-stage multi-sensor fusion escalation with live SSD1306 OLED telemetry and acoustic/strobe alarms | [![CI](https://github.com/oktafianbp/esp32-forest-fire-early-warning/actions/workflows/ci.yml/badge.svg)](https://github.com/oktafianbp/esp32-forest-fire-early-warning/actions/workflows/ci.yml) |
+
+Additional documented builds: [`esp32-hydroponic-reservoir-telemetry`](https://github.com/oktafianbp/esp32-hydroponic-reservoir-telemetry) ([Demo](https://youtu.be/wnlTxblHokY)) · [`iot-smart-parking-safety-telemetry`](https://github.com/oktafianbp/iot-smart-parking-safety-telemetry)
+
+---
+
+## Industrial Experience & Academic Credentials
+
+* **PT Industri Kereta Api (Persero), Engineering Development Center (`Aug 2026 - Present`):** Built and bench-validated the 15 kW 3-phase compressor motor protection & Web SCADA panel (`PROD_PM2230_V19`), and co-architected a 6-division rolling stock cost-estimation & executive approval platform (Zero-Trust IAM, OWASP Top 10, GitLab CI/CD, 394 automated tests).
+* **PT PLN (Persero) UP3 Surakarta, ULP Kartasura (`Oct 2024 - Nov 2024`):** Assisted live 20 kV distribution inspections (transformers, MV cables, PMT breakers, LBS/DS switches, protection relays) with zero K3 incidents and zero outages during PEPARNAS standby; evaluated **347 live-line (PDKB) maintenance jobs** across **908,834 customers** preserving **18,143.197 kWh** (`Rp 20,566,420.53`).
+* **Peer-Reviewed Publication (`JUPAMU Vol. 1 No. 3, May 2026`):** Led a 5-member team deploying six 100 Wp (600 W total) off-grid LiFePO4 solar street lights (**87.6% capital cost savings**). DOI: [`10.66031/jupamu.v1i3.297`](https://doi.org/10.66031/jupamu.v1i3.297).
+* **Core Competencies:** `IEC 60947`, `20 kV Distribution & PDKB`, `IEEE 1366`, `Siemens S7-1200 (TIA Portal LAD/FBD/SCL)`, `Beckhoff TwinCAT 3`, `Modbus RTU (RS485)`, `AutoCAD Electrical`, `ETAP`, `MATLAB/Simulink`, `LTspice`, `ESP32 Dual-Core FreeRTOS`, `Laravel 11 (PHP 8.3)`, `Python`, `Docker`, `GitLab CI/CD`, `MikroTik VLAN/Routing (UKK Certified)`.
+
+---
+
+## Self-Hosted Telemetry Snapshot (Weekly CI Verified)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry_card_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/telemetry_card_light.svg">
+  <img alt="Oktafian Engineering Telemetry Snapshot" src="assets/telemetry_card_light.svg" width="880">
+</picture>
