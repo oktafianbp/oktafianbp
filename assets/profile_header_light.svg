@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" role="img" aria-label="Oktafian Bayu Prakosa Engineering Workspace Header (Light Theme)">
+  <rect x="0" y="0" width="880" height="176" rx="18" fill="#F2F7F5" stroke="#DCE7E3" stroke-width="1.5"/>
+  <rect x="14" y="14" width="60" height="148" rx="14" fill="#0A2420"/>
+  <rect x="24" y="26" width="40" height="36" rx="9" fill="#0F2D27" stroke="#34D399" stroke-width="1.6"/>
+  <text x="44" y="49" text-anchor="middle" fill="#34D399" font-family="Consolas,monospace" font-size="13" font-weight="700">OBP</text>
+  <circle cx="44" cy="88" r="10" fill="none" stroke="#34D399" stroke-width="1.5"/>
+  <text x="44" y="91" text-anchor="middle" fill="#34D399" font-family="Consolas,monospace" font-size="7.5" font-weight="700">M3~</text>
+  <path d="M33 118h6M39 112v12M49 112v12M49 118h6" stroke="#38BDF8" stroke-width="1.5"/>
+  <rect x="36" y="138" width="16" height="10" fill="none" stroke="#FBBF24" stroke-width="1.4"/>
+  <path d="M44 138v10M36 143h16" stroke="#FBBF24" stroke-width="1.1"/>
+
+  <rect x="88" y="14" width="778" height="148" rx="14" fill="#FFFFFF" stroke="#DCE7E3" stroke-width="1"/>
+  <text x="110" y="50" fill="#0F172A" font-family="Georgia,serif" font-size="25" font-weight="700">Oktafian Bayu Prakosa, S.T.</text>
+  <text x="110" y="72" fill="#047857" font-family="Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="700">Electrical, Power &amp; Industrial Automation Engineer  |  IIoT &amp; Enterprise Software</text>
+  <text x="110" y="91" fill="#475569" font-family="Segoe UI,Arial,sans-serif" font-size="11">UII Electrical Engineering (IABEE · Washington Accord) · PT INKA · PT PLN 20 kV · Madiun, Indonesia</text>
+
+  <rect x="110" y="106" width="176" height="40" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="122" y="122" fill="#065F46" font-family="Consolas,monospace" font-size="10" font-weight="700">15 kW MOTOR SCADA</text>
+  <text x="122" y="137" fill="#0F172A" font-family="Segoe UI,Arial,sans-serif" font-size="10">IEC 60947 · 7.0 s Debounce</text>
+
+  <rect x="296" y="106" width="182" height="40" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="308" y="122" fill="#1E40AF" font-family="Consolas,monospace" font-size="10" font-weight="700">18,143.197 kWh SAVED</text>
+  <text x="308" y="137" fill="#0F172A" font-family="Segoe UI,Arial,sans-serif" font-size="10">347 PLN 20 kV PDKB Jobs</text>
+
+  <rect x="488" y="106" width="174" height="40" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="500" y="122" fill="#065F46" font-family="Consolas,monospace" font-size="10" font-weight="700">394 AUTOMATED TESTS</text>
+  <text x="500" y="137" fill="#0F172A" font-family="Segoe UI,Arial,sans-serif" font-size="10">&gt;6,255 Assertions · 85% ETag</text>
+
+  <rect x="672" y="106" width="174" height="40" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+  <text x="684" y="122" fill="#92400E" font-family="Consolas,monospace" font-size="10" font-weight="700">ETS TOEFL ITP 590</text>
+  <text x="684" y="137" fill="#0F172A" font-family="Segoe UI,Arial,sans-serif" font-size="10">CEFR B2 Silver · L: 63 (C1)</text>
+
+  <rect x="650" y="28" width="196" height="24" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="1"/>
+  <circle cx="665" cy="40" r="4" fill="#047857"/>
+  <text x="676" y="44" fill="#065F46" font-family="Consolas,monospace" font-size="9.5" font-weight="700">AVAILABLE · GLOBAL RELOC</text>
+  <text x="846" y="70" text-anchor="end" fill="#1D4ED8" font-family="Consolas,monospace" font-size="9.5" font-weight="700">oktafianbp.github.io</text>
+  <text x="846" y="85" text-anchor="end" fill="#475569" font-family="Consolas,monospace" font-size="9">bit.ly/oktafianbp-portfolio</text>
+</svg>

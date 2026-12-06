@@ -1,10 +1,16 @@
-![Oktafian Bayu Prakosa Engineering Monograph Header](assets/profile_monograph_header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile_header_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile_header_light.svg">
+  <img alt="Oktafian Bayu Prakosa Engineering Workspace Header" src="assets/profile_header_light.svg" width="880">
+</picture>
 
 # Oktafian Bayu Prakosa, S.T.
 
-**[Live Interactive Portfolio & 5 Engineering Labs (oktafianbp.github.io)](https://oktafianbp.github.io/)** · **[Notion Engineering Portfolio (bit.ly/oktafianbp-portfolio)](https://bit.ly/oktafianbp-portfolio)** · **[LinkedIn](https://linkedin.com/in/oktafianbp)** · **[ETS TOEFL ITP 590 Silver Cert.](https://oktafianbp.github.io/assets/docs/TOEFL_ITP_590_Silver_Certificate_Public.pdf)** · **[ooktafian77@gmail.com](mailto:ooktafian77@gmail.com)**
+**[Live Interactive Workspace v4 & 5 SCADA Labs (oktafianbp.github.io)](https://oktafianbp.github.io/)** · **[Track A: Power & PLC](https://oktafianbp.github.io/?track=power)** · **[Track B: IIoT & Fullstack](https://oktafianbp.github.io/?track=systems)** · **[Notion Portfolio (bit.ly/oktafianbp-portfolio)](https://bit.ly/oktafianbp-portfolio)** · **[LinkedIn](https://linkedin.com/in/oktafianbp)** · **[GitLab](https://gitlab.com/oktafianbp)** · **[ETS TOEFL 590 PDF](https://oktafianbp.github.io/assets/docs/TOEFL_ITP_590_Silver_Certificate_Public.pdf)** · **[ooktafian77@gmail.com](mailto:ooktafian77@gmail.com)**
 
-B.Eng. in Electrical Engineering graduate from Universitas Islam Indonesia (**Accredited Unggul BAN-PT & International IABEE**, **GPA 3.20/4.00**, **Official ETS TOEFL ITP 590 CEFR B2 Silver [Cert. No. 1507638, Listening 63 C1]**). My work connects shop-floor power, protection, and automation engineering (3-phase motor protection, 20 kV utility distribution, Siemens S7-1200 & Beckhoff TwinCAT 3 PLC/SCADA, off-grid solar PV) with CI-verified industrial software and IIoT telemetry.
+[![Profile CI](https://github.com/oktafianbp/oktafianbp/actions/workflows/verify-profile.yml/badge.svg)](https://github.com/oktafianbp/oktafianbp/actions/workflows/verify-profile.yml) [![Portfolio CI](https://github.com/oktafianbp/oktafianbp.github.io/actions/workflows/ci-verify.yml/badge.svg)](https://github.com/oktafianbp/oktafianbp.github.io/actions/workflows/ci-verify.yml)
+
+B.Eng. in Electrical Engineering graduate from Universitas Islam Indonesia (**BAN-PT Unggul & IABEE Accredited, Full Signatory of the Washington Accord**, **GPA 3.20/4.00**, **Official ETS TOEFL ITP 590 Silver, overall CEFR B2 [Cert. No. 1507638; Listening 63/68 C1]**). Builds live industrial power, protection, and automation systems (15 kW 3-phase motor protection, 20 kV utility distribution, Siemens S7-1200 & Beckhoff TwinCAT 3 PLC/SCADA, off-grid solar PV) alongside CI-verified enterprise software and IIoT telemetry. *(Canonical code host: GitHub · Mirror/DevSecOps profile: [gitlab.com/oktafianbp](https://gitlab.com/oktafianbp)).*
 
 ---
 
