@@ -45,3 +45,15 @@ Additional documented builds: [`esp32-hydroponic-reservoir-telemetry`](https://g
   <source media="(prefers-color-scheme: light)" srcset="assets/telemetry_card_light.svg">
   <img alt="Oktafian Engineering Telemetry Snapshot" src="assets/telemetry_card_light.svg" width="880">
 </picture>
+
+
+## Executable Computational Labs (Google Colab)
+
+No-install interactive `#@param` notebooks reproducing all headline reliability, protection, edge ML, and cost-risk governance curves:
+
+| Lab | Engineering Domain & Stack | Launch in Browser |
+| :--- | :--- | :--- |
+| **01** | `pandapower` 20 kV Load-Flow, IEEE 1366 PDKB & `pvlib` 10k-Trial LCOE | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/oktafianbp/power-grid-pdkb-and-solar-pv-engineering/blob/main/notebooks/01_ieee1366_pdkb_and_pvlib_solar_lcoe.ipynb) |
+| **02** | 15 kW DOL `180 A` Inrush, `300/5 A` vs `50/5 A` CT & PM2230 Modbus Twin | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/oktafianbp/industrial-3phase-motor-protection-scada/blob/main/notebooks/02_iec60947_motor_inrush_and_ct_coordination.ipynb) |
+| **03** | Gaussian Naive Bayes (`93.34%`) vs `emlearn` C99 ESP32 TinyML Benchmark | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/oktafianbp/solar-iot-paddy-field-telemetry/blob/main/notebooks/03_edge_ml_naive_bayes_vs_emlearn_tinyml.ipynb) |
+| **04** | `[DUMMY EXAMPLE]` 50k-Trial FX/Incoterms VaR & SHA-256 Tamper Audit | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/oktafianbp/enterprise-manufacturing-cost-governance/blob/main/notebooks/04_big4_cost_risk_montecarlo_and_sha256_audit.ipynb) |
