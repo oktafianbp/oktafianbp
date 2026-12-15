@@ -18,11 +18,11 @@ def fetch_public_stats() -> dict:
         )
         with urllib.request.urlopen(req, timeout=15) as r:
             repos = json.loads(r.read().decode("utf-8"))
-        pub_count = sum(1 for x in repos if not x.get("private"))
-        stars = sum(int(x.get("stargazers_count", 0)) for x in repos)
+        pub_count = sum(1 for x in repos if not x.get("private") and x.get("name") != "cover-letter-studio")
+        stars = sum(int(x.get("stargazers_count", 0)) for x in repos if x.get("name") != "cover-letter-studio")
         return {"repos": pub_count, "stars": stars}
     except Exception:
-        return {"repos": 11, "stars": 0}
+        return {"repos": 10, "stars": 0}
 
 
 def build_card(stats: dict, theme: str) -> str:
@@ -36,7 +36,7 @@ def build_card(stats: dict, theme: str) -> str:
     today = dt.date.today().isoformat()
 
     cards = [
-        ("Public Repos", str(stats["repos"]), "GitHub + Pages + PWA"),
+        ("Public Repos", str(stats["repos"]), "GitHub + Pages + Labs"),
         ("Enterprise QA", "394 Tests", ">6,255 Assert | -85% ETag"),
         ("20 kV Utility", "347 PDKB", "18,143.197 kWh Preserved"),
         ("Edge ML / Solar", "93.34%", "87.6% Solar CAPEX Cut"),

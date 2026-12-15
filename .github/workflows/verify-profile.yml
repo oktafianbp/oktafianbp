@@ -40,7 +40,7 @@ jobs:
               ET.fromstring(p.read_text(encoding="utf-8"))
               assert asset in readme, f"Unreferenced {asset}"
           assert not list(pathlib.Path(".github").glob("*bot*.yml")), "Forbidden bot config"
-          for banned in ("\u2014", "\u2013", "\u2192", "glints", "2027"):
+          for banned in ("\u2014", "\u2013", "\u2192", "glints", "2027", "cover-letter-studio"):
               assert banned.lower() not in readme.lower(), f"Forbidden token: {banned!r}"
           banned_hashes = {
               "b940b1a390ea89df44247f706a3447be803218e791a698baa63e2d0be0c4d189",
@@ -53,7 +53,7 @@ jobs:
               assert hashlib.sha256(tok.encode()).hexdigest() not in banned_hashes, "Forbidden attribution token"
           assert not re.search(r"\b\d{16}\b", readme), "Forbidden 16-digit ID pattern in README"
           assert not re.search(r"(?:\+62\s?|0)8(?:13|22)\d{2,}", readme), "Forbidden phone pattern in README"
-          for req in ("oktafianbp.github.io", "cover-letter-studio", "bit.ly/oktafianbp-portfolio", "1507638", "prefers-color-scheme: dark"):
+          for req in ("oktafianbp.github.io", "oktafianbp.github.io/labs/", "bit.ly/oktafianbp-portfolio", "1507638", "prefers-color-scheme: dark"):
               assert req in readme, f"Missing required reference: {req}"
           print("PROFILE CI PASS: dual-theme SVGs & telemetry cards valid XML, README privacy & links clean.")
           PY
