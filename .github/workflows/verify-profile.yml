@@ -40,14 +40,24 @@ jobs:
               ET.fromstring(p.read_text(encoding="utf-8"))
               assert asset in readme, f"Unreferenced {asset}"
           assert not list(pathlib.Path(".github").glob("*bot*.yml")), "Forbidden bot config"
-          for banned in ("\u2014", "\u2013", "\u2192", "glints", "2027", "cover-letter-studio", "studio.minutes.my.id", "bit.ly/oktafianbp", "freckle-cemetery", "prod_pm2230_v19"):
-              assert banned.lower() not in readme.lower(), f"Forbidden token: {banned!r}"
+          for banned in ("\u2014", "\u2013", "\u2192"):
+              assert banned not in readme, f"Forbidden punctuation: {banned!r}"
           banned_hashes = {
               "b940b1a390ea89df44247f706a3447be803218e791a698baa63e2d0be0c4d189",
               "0de9f13f6c1273b2e779d81e434ee5868e658c7529b9e0d2b267af7fa2b9c073",
               "cfdeef7d67804ae9fd85d18c2c58c23cec00b094d9dd929f5bb6308b57537fbf",
               "5b70ccdcefc59ae04e93f09d3515dfbe9a4ac5bde6b5ff398982fc00deccf364",
               "ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32",
+              "78457d6e0bd8be143fab3b7ef0162f53991f9f309bacad44de25a2cf5b8a4d5c",
+              "612481fa0d3cc79159e1d75ec68f8235c378fe28d6600a8d40713cb76811888f",
+              "db9ee4b85e91af5b66e1b9350e2c4fb8350598dc4fb410c6c24bb9268589c8d6",
+              "3c62fd67dd68012b1188b5ca90041d841dc8bf2ef628457596ccda6136759744",
+              "b5a2c96250612366ea272ffac6d9744aaf4b45aacd96aa7cfcb931ee3b558259",
+              "832db459b6528aef6291aab7a94413598b225d74d145c4fea42ce37adea146b1",
+              "5187e59d9b00ec8dfc6ace45de7dbe473e2bd703a4b9ad7ca69e8ce40d1a5d70",
+              "5313e5bf17148de844ff74be3663d47c6e361ca469b30a36337701233c89a15e",
+              "ca62dd3859ede37005e4801761d9b89c464485a2fc33f2241201d933c7e983eb",
+              "0be9a3f02f499586af32ed46d6755b6f21d407489c1d06cde791f53a73a6d60f",
           }
           for tok in re.findall(r"[a-z0-9./_-]{4,}", readme.lower()):
               assert hashlib.sha256(tok.encode()).hexdigest() not in banned_hashes, "Forbidden attribution token"

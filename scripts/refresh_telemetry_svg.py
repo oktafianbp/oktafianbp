@@ -18,8 +18,8 @@ def fetch_public_stats() -> dict:
         )
         with urllib.request.urlopen(req, timeout=15) as r:
             repos = json.loads(r.read().decode("utf-8"))
-        pub_count = sum(1 for x in repos if not x.get("private") and x.get("name") != "cover-letter-studio")
-        stars = sum(int(x.get("stargazers_count", 0)) for x in repos if x.get("name") != "cover-letter-studio")
+        pub_count = sum(1 for x in repos if not x.get("private"))
+        stars = sum(int(x.get("stargazers_count", 0)) for x in repos if not x.get("private"))
         return {"repos": pub_count, "stars": stars}
     except Exception:
         return {"repos": 10, "stars": 0}
@@ -27,17 +27,17 @@ def fetch_public_stats() -> dict:
 
 def build_card(stats: dict, theme: str) -> str:
     dark = theme == "dark"
-    bg = "#061412" if dark else "#F2F7F5"
-    card = "#0A2420" if dark else "#FFFFFF"
-    border = "#1E4E45" if dark else "#CBD5E1"
-    ink = "#F8FAFC" if dark else "#0A2420"
-    muted = "#CBD5E1" if dark else "#334155"
-    acc = "#34D399" if dark else "#047857"
+    bg = "#0E1114" if dark else "#F7F7F4"
+    card = "#161B20" if dark else "#FFFFFF"
+    border = "#28313A" if dark else "#D4D8DC"
+    ink = "#F3F5F7" if dark else "#111315"
+    muted = "#AEB9C4" if dark else "#434B54"
+    acc = "#34D399" if dark else "#0B5D4E"
     today = dt.date.today().isoformat()
 
     cards = [
         ("Public Repos", str(stats["repos"]), "GitHub + Pages + Labs"),
-        ("Enterprise QA", "394 Tests", ">6,255 Assert | -85% ETag"),
+        ("Enterprise QA", "394 Tests", "> 6,255 Assert | -85% ETag"),
         ("20 kV Utility", "347 PDKB", "18,143.197 kWh Preserved"),
         ("Edge ML / Solar", "93.34%", "87.6% Solar CAPEX Cut"),
     ]
