@@ -38,7 +38,7 @@ def build_card(stats: dict, theme: str) -> str:
     cards = [
         ("Public Repos", str(stats["repos"]), "GitHub + Pages + Labs"),
         ("Enterprise QA", "394 Tests", "> 6,255 Assert | -85% ETag"),
-        ("20 kV Utility", "347 PDKB", "18,143.197 kWh Preserved"),
+        ("20 kV Utility", "347 PDKB", "18,143.2 kWh Preserved"),
         ("Edge ML / Solar", "93.34%", "87.6% Solar CAPEX Cut"),
     ]
     blocks = []
