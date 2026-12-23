@@ -38,8 +38,8 @@ def build_card(stats: dict, theme: str) -> str:
     cards = [
         ("Public Repos", str(stats["repos"]), "GitHub + Pages + Labs"),
         ("Enterprise QA", "394 Tests", "> 6,255 Assert | -85% ETag"),
-        ("20 kV Utility", "347 PDKB", "18,143.2 kWh Preserved"),
-        ("Edge ML / Solar", "93.34%", "87.6% Solar CAPEX Cut"),
+        ("20 kV Utility", "-53.4% SAIDI", "-68.4% SAIFI | 0 HSE/K3"),
+        ("UII Thesis IoT", "93.34%", "FC-28 Moisture (n = 50)"),
     ]
     blocks = []
     for i, (lbl, val, sub) in enumerate(cards):
