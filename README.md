@@ -12,7 +12,7 @@
 
 [![Profile CI](https://github.com/oktafianbp/oktafianbp/actions/workflows/verify-profile.yml/badge.svg)](https://github.com/oktafianbp/oktafianbp/actions/workflows/verify-profile.yml) [![Portfolio CI](https://github.com/oktafianbp/oktafianbp.github.io/actions/workflows/ci-verify.yml/badge.svg)](https://github.com/oktafianbp/oktafianbp.github.io/actions/workflows/ci-verify.yml)
 
-B.Eng. in Electrical Engineering from Universitas Islam Indonesia (BAN-PT Unggul & IABEE Washington Accord, GPA 3.20 / 4.00, ETS TOEFL ITP 590 Silver [Listening 63/68 C1], UKK Network Technician PT BEON x MikroTik [SRK/479]). Builds industrial motor protection panels, 20 kV utility reliability analyses, Siemens S7-1200 / TwinCAT 3 PLC logic, embedded IIoT hardware, and tested Laravel 11 web applications. *(GitLab mirror: [gitlab.com/oktafianbp](https://gitlab.com/oktafianbp)).*
+B.Eng. in Electrical Engineering from Universitas Islam Indonesia (BAN-PT Unggul & IABEE Washington Accord, GPA 3.20 / 4.00, ETS TOEFL ITP 590 Silver [Listening 63/68 C1, Cert. No. 1507638], UKK Network Technician PT BEON x MikroTik [SRK/479]). Builds industrial motor protection panels, 20 kV utility reliability analyses, Siemens S7-1200 / TwinCAT 3 PLC logic, embedded IIoT hardware, and tested Laravel 11 web applications. *(GitLab mirror: [gitlab.com/oktafianbp](https://gitlab.com/oktafianbp)).*
 
 ---
 
