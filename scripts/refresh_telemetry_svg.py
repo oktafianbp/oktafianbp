@@ -31,7 +31,7 @@ def build_card(stats: dict, theme: str) -> str:
     card = "#161B20" if dark else "#FFFFFF"
     border = "#28313A" if dark else "#D4D8DC"
     ink = "#F3F5F7" if dark else "#111315"
-    muted = "#AEB9C4" if dark else "#434B54"
+    muted = "#B8C4D0" if dark else "#434B54"
     acc = "#34D399" if dark else "#0B5D4E"
     today = dt.date.today().isoformat()
 
